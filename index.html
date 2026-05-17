@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇</title>
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="贪吃蛇小游戏">
+      <section class="topbar">
+        <div>
+          <h1>贪吃蛇</h1>
+          <p id="statusText">按任意键开始游戏</p>
+        </div>
+        <div class="scoreboard" aria-label="计分板">
+          <div>
+            <span>得分</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>最高</span>
+            <strong id="bestScore">0</strong>
+          </div>
+          <div>
+            <span>生命</span>
+            <strong id="hp">3</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="board-wrap">
+        <canvas id="gameCanvas" width="1254" height="1254" aria-label="游戏画布"></canvas>
+        <div id="overlay" class="overlay">
+          <strong>准备好了吗？</strong>
+          <span>方向键 / WASD / 滑动 控制移动</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="游戏控制">
+        <button id="restartBtn" type="button">重开</button>
+        <div class="speed-control" aria-label="速度控制">
+          <button id="speedDownBtn" type="button" aria-label="降低速度">-</button>
+          <span>速度 <strong id="speedLabel">普通</strong></span>
+          <button id="speedUpBtn" type="button" aria-label="提高速度">+</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js?v=8"></script>
+  </body>
+</html>
